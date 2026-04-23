@@ -69,10 +69,10 @@ if (amal === "+") {
 
 
 
-let n = Number(prompt("n="));
+let n2 = Number(prompt("n="));
 let sum = 0;
 
-for (let i = 1; i <= n; i++) {
+for (let i = 1; i <= n2; i++) {
     sum += i;
 }
 console.log("yig‘indi:", sum);
@@ -80,7 +80,7 @@ console.log("yig‘indi:", sum);
 
 
 
-let n=Number(prompt("n="))
+let n2=Number(prompt("n="))
 for(let i=1; i<=10; i++){
-   console.log(i*n)
+   console.log(i*n2)
 }
