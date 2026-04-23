@@ -1,7 +1,3 @@
-
-
-
-
 let n1 = Number(prompt("Son kiriting:"));
 if (n1 % 2 === 0) {
     console.log("bu juft son");
@@ -80,7 +76,7 @@ console.log("yig‘indi:", sum);
 
 
 
-let n2=Number(prompt("n="))
+let n3=Number(prompt("n="))
 for(let i=1; i<=10; i++){
-   console.log(i*n2)
+   console.log(i*n3)
 }
